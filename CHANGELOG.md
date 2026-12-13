@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/koki-develop/ghatree/compare/v0.4.0...v0.4.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update yaml to 2.8.3 ([#25](https://github.com/koki-develop/ghatree/issues/25)) ([8b6c267](https://github.com/koki-develop/ghatree/commit/8b6c2675fe6c828b34a2f2aaaa306b84a9961ea6))
+
 ## [0.4.0](https://github.com/koki-develop/ghatree/compare/v0.3.0...v0.4.0) (2025-08-21)
 
 
